@@ -1,0 +1,14 @@
+a=3
+b=3.14
+c=True
+d="44"
+print("Type a=", type(a))
+print("Type b=", type(b))
+print("Type c=", type(c))
+print("Type d=", type (d))
+a= float(a)
+print("Type a=",type(a),a)
+b= str(b)
+print("Type b=", type(b),b)
+d= int(d)
+print("Type d=", type(d),d)
